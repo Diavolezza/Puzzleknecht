@@ -2912,6 +2912,38 @@
           }
         }
       }
+    },
+    "Updates für alle Apps auf dem Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates für alle Apps auf dem Mac"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates for all the apps on your Mac"
+          }
+        }
+      }
+    },
+    "Öffnet die Projektseite" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet die Projektseite"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the project page"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

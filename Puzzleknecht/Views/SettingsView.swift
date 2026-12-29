@@ -71,7 +71,7 @@ struct SettingsView: View {
                                     }
                                     .foregroundStyle(Theme.ink)
                                 }
-                                .accessibilityHint(Text("Öffnet den App Store"))
+                                .accessibilityHint(app.appStoreID == nil ? Text("Öffnet die Projektseite") : Text("Öffnet den App Store"))
                             }
                         }
                     } header: {

@@ -115,3 +115,5 @@ Alle Fotos werden nur auf dem Gerät verarbeitet und gespeichert. Die App hat ke
   [App Store](https://apps.apple.com/de/app/id6826591590) · [GitHub](https://github.com/Diavolezza/wortuhr)
 - **CreepSmash** – Tower Defense für 1 bis 4 Spieler, für iPhone, iPad und Mac:
   [App Store](https://apps.apple.com/de/app/id6825708987) · [GitHub](https://github.com/Diavolezza/CreepSmashIOS)
+- **Appmeister** – Updates für alle Apps auf dem Mac:
+  [GitHub](https://github.com/Diavolezza/Appmeister)
