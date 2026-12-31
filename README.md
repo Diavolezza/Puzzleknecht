@@ -55,10 +55,15 @@ measurements: [`docs/energy.md`](docs/energy.md).
 | `Puzzleknecht.xcodeproj`, `Puzzleknecht/` | iOS app (SwiftUI, SwiftData, iOS 17 or later), German and English |
 | `PuzzleknechtCore/` | Swift package with the method, unit tests and the test tool `pk-eval` |
 | `prototyp/` | Feasibility study in Python/OpenCV, see `prototyp/README.md` |
+| `docs/arc42.md`, `docs/arc42.de.md` | Architecture description, English and German |
 | `docs/energy.md` | Energy efficiency: decisions, measurements, changes (running record) |
 | `tools/make_icon.py` | Draws the app icon |
 | `tools/sample/` | Builds the sample puzzle (public-domain paintings only) |
 | `tools/appstore/`, `docs/appstore/` | App Store: texts, web pages, upload, screenshots, API script (see `docs/appstore/release.md`) |
+
+## Architecture
+
+The [architecture description based on arc42](docs/arc42.md) covers goals, building blocks, runtime behavior, decisions and risks in a short version with diagrams.
 
 ## Build and test
 

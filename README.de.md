@@ -57,10 +57,15 @@ gleicher Trefferquote. SIFT in Kacheln senkte den Speicherbedarf beim Vorbereite
 | `Puzzleknecht.xcodeproj`, `Puzzleknecht/` | iOS-App (SwiftUI, SwiftData, ab iOS 17), Deutsch und Englisch |
 | `PuzzleknechtCore/` | Swift-Package mit dem Verfahren, Unit-Tests und dem Prüfwerkzeug `pk-eval` |
 | `prototyp/` | Machbarkeitstest in Python/OpenCV, siehe `prototyp/README.md` |
+| `docs/arc42.de.md`, `docs/arc42.md` | Architekturbeschreibung, Deutsch und Englisch |
 | `docs/energy.md` | Energiebedarf: Entscheidungen, Messungen, Änderungen (fortlaufend) |
 | `tools/make_icon.py` | Zeichnet das App-Symbol |
 | `tools/sample/` | Erzeugt das Beispielpuzzle (nur gemeinfreie Gemälde) |
 | `tools/appstore/`, `docs/appstore/` | App Store: Texte, Webseiten, Hochladen, Bildschirmfotos, API-Skript (siehe `docs/appstore/release.md`) |
+
+## Architektur
+
+Die [Architekturbeschreibung nach arc42](docs/arc42.de.md) enthält Ziele, Bausteine, Abläufe, Entscheidungen und Risiken in einer Kurzfassung mit Diagrammen.
 
 ## Bauen und prüfen
 
